@@ -1,0 +1,21 @@
+
+PROJECT: Swynex AI Internship Task 04
+TITLE: Deliver Tested Assistant
+
+ASSUMPTIONS:
+1. The supplied practice-data.csv contains fictional practice data.
+2. The reference answers are treated as verified answers for this demo.
+3. The assistant uses exact question matching.
+
+LIMITATIONS:
+1. The assistant cannot answer questions outside the dataset.
+2. It does not use a real AI model or external API.
+3. It does not connect to real customer accounts.
+4. Similar questions with different wording may not match.
+5. This is a practice demo, not a production support system.
+
+TOOLS:
+Python
+Google Colab
+Pandas
+CSV and JSON files

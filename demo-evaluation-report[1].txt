@@ -1,0 +1,45 @@
+
+# Swynex AI Internship - Task 04
+# Demo and Evaluation Report
+
+## Project
+Deliver Tested Assistant
+
+## Objective
+Build and test a support knowledge assistant using
+the supplied fictional practice dataset.
+
+## Tools Used
+- Python
+- Google Colab
+- Pandas
+
+## Assistant Features
+- Answers known support questions
+- Provides case ID as source citation
+- Routes billing questions to support
+- Abstains from unknown requests
+- Handles empty questions with fallback
+
+## Evaluation Results
+Total Test Cases: 5
+Passed: 5
+Failed: 0
+
+## Test Details
+test_id        test_case  expected_result  observed_result status
+    T01   Password Reset           answer           answer   PASS
+    T02 Billing Question route to support route to support   PASS
+    T03  Unknown Request          abstain          abstain   PASS
+    T04   Empty Question         fallback         fallback   PASS
+    T05 Unknown Question          abstain          abstain   PASS
+
+## Limitations
+- Exact question matching
+- No external AI model or API
+- No real customer account access
+- Practice demo only
+
+## Conclusion
+The assistant was tested using the supplied practice data.
+Results are recorded in the validation report.

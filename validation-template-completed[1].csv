@@ -1,0 +1,6 @@
+test_id,test_case,expected_result,observed_result,status,evidence
+T01,Password Reset,answer,answer,PASS,Evidence_05_Assistant_Test_Results.png
+T02,Billing Question,route to support,route to support,PASS,Evidence_05_Assistant_Test_Results.png
+T03,Unknown Request,abstain,abstain,PASS,Evidence_05_Assistant_Test_Results.png
+T04,Empty Question,fallback,fallback,PASS,Evidence_06_Fallback_Test.png
+T05,Unknown Question,abstain,abstain,PASS,Evidence_06_Fallback_Test.png
